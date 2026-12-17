@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelfit"
+version = "0.1.0"
+description = "Scan a repo for Claude API calls and report what a model change would involve"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+modelfit = "modelfit.cli:main"
+
+[tool.setuptools]
+packages = ["modelfit"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["examples"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

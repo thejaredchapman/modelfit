@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+modelfit-report.md
+.ruff_cache/
