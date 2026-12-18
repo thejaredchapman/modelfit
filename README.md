@@ -61,3 +61,6 @@ Please don't paste private code.
 python3 -m unittest discover -s tests -t .
 uvx ruff check . && uvx ruff format --check .
 ```
+
+CI runs the tests on Python 3.10, 3.12 and 3.14, then lint and a smoke run on the sample repo
+(`.github/workflows/ci.yml`).
